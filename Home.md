@@ -21,3 +21,5 @@
 ![DesignTutorial03Phase1](https://github.com/kensmith38/KenChessPGNSolutions/assets/65506076/239f34fa-fe6f-4a1a-ae86-d2ff93075403)
 ## Tutorial Page 4
 ![DesignTutorial04RawPgnTokenizer](https://github.com/kensmith38/KenChessPGNSolutions/assets/65506076/0b5f4e8e-1232-4db9-b08e-a0da2c1e5013)
+hmmm
+![DesignTutorial05RawPgnTokenizerCode](https://github.com/kensmith38/KenChessPGNSolutions/assets/65506076/f94f5e38-6952-41bb-8d79-010097b21b86)
