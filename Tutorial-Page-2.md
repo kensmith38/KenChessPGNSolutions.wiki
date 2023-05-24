@@ -1,0 +1,1 @@
+![DesignTutorial02Objective](https://github.com/kensmith38/KenChessPGNSolutions/assets/65506076/1a8d284c-a5e1-4b8a-bd31-fea2408ff4a4)
