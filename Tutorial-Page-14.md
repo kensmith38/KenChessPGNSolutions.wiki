@@ -1,0 +1,1 @@
+![DesignTutorial14RichTextDetails2](https://github.com/kensmith38/KenChessPGNSolutions/assets/65506076/007f2633-8ef9-4ab5-9c3a-c9bf6e96483c)
