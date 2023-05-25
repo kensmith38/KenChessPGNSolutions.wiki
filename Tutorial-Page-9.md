@@ -1,0 +1,1 @@
+![DesignTutorial09ExplainFindingParentNode](https://github.com/kensmith38/KenChessPGNSolutions/assets/65506076/3c8d700d-d10e-4d1c-be31-cc399a8f0692)
