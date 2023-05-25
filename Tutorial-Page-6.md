@@ -1,0 +1,1 @@
+![DesignTutorial06ExtractGameTags](https://github.com/kensmith38/KenChessPGNSolutions/assets/65506076/3d0b0aba-3510-4d29-ba1b-5cef670cebfe)
