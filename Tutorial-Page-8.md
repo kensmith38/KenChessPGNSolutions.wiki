@@ -1,0 +1,1 @@
+![DesignTutorial08ParseBlobsIntoNodes](https://github.com/kensmith38/KenChessPGNSolutions/assets/65506076/6a2c20f4-c936-4ad2-af35-ef83bad060b4)
