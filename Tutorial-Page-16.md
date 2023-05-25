@@ -1,0 +1,1 @@
+![DesignTutorial16AlgorithmSANtoUCIfor RNBQK](https://github.com/kensmith38/KenChessPGNSolutions/assets/65506076/2e5d1d5e-1159-4d6d-8f60-0e541255055c)
