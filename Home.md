@@ -17,7 +17,6 @@
 <!--
 ## Tutorial Page 1
 ![DesignTutorial01Prerequisites](https://github.com/kensmith38/KenChessPGNSolutions/assets/65506076/9c46e507-3b37-40cd-850c-002949526c98)
-
 ## Tutorial Page 2
 ![DesignTutorial02Objective](https://github.com/kensmith38/KenChessPGNSolutions/assets/65506076/1a8d284c-a5e1-4b8a-bd31-fea2408ff4a4)
 ## Tutorial Page 3
