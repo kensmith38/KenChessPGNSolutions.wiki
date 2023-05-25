@@ -12,6 +12,8 @@
     - UtilitiesLegalUCIMoves: get all legal moves for active player
     - UtilitiesConvertPgnSANtoUCI: convert moves to Universal Chess Interface notation
     - StructuredPGNGame: Powerful C# Class object easily created from raw PGN ASCII multi-game text (and a specific game number).
+
+## The Design Tutorial starts on the next page.
 <!--
 ## Tutorial Page 1
 ![DesignTutorial01Prerequisites](https://github.com/kensmith38/KenChessPGNSolutions/assets/65506076/9c46e507-3b37-40cd-850c-002949526c98)
