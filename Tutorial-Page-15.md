@@ -1,0 +1,1 @@
+![DesignTutorial15AlgorithmSANtoUCI](https://github.com/kensmith38/KenChessPGNSolutions/assets/65506076/1a9962e2-d081-4bca-b501-08be4877801a)
