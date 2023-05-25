@@ -1,0 +1,1 @@
+![DesignTutorial17AlgorithmSANtoUCIWhenDisambiguation](https://github.com/kensmith38/KenChessPGNSolutions/assets/65506076/59fcd826-f9dd-4d6a-bdba-a6d1b2d01cc1)
