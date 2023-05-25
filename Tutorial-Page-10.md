@@ -1,0 +1,1 @@
+![DesignTutorial10SetRemainingPropertiesForNodes](https://github.com/kensmith38/KenChessPGNSolutions/assets/65506076/357b69d2-45fd-488b-8932-0d9720927ca6)
